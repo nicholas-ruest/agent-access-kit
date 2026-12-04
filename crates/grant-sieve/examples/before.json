@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "as_of": "2026-11-27T20:00:00-05:00",
+  "resources": [
+    "repo:acme/api",
+    "repo:acme/web"
+  ],
+  "actions": [
+    "read",
+    "write",
+    "deploy",
+    "delete"
+  ],
+  "grants": [
+    {
+      "id": "deploy-window",
+      "principal": "release-bot",
+      "resource": "repo:acme/api",
+      "actions": ["read", "deploy"],
+      "expires_at": "2026-11-28T02:00:00Z",
+      "note": "API release window"
+    }
+  ]
+}
