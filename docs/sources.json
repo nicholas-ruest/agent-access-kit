@@ -1,0 +1,66 @@
+[
+  {
+    "name": "referent-gate",
+    "repository": "https://github.com/nicholas-ruest/referent-gate",
+    "revision": "fa189d9328d478fdda54b24be97719e682cbc4d4",
+    "license": "MIT",
+    "description": "Fail-closed referential ambiguity checks for agent actions",
+    "changes": "CLI moved into shared module; original binary delegates to it. Domain library unchanged except module export. Release profile centralized; deprecated test binary lookup modernized."
+  },
+  {
+    "name": "tierlock",
+    "repository": "https://github.com/nicholas-ruest/tierlock",
+    "revision": "b297382c4e7ff5962915d838ce2003b6e4e1e6ab",
+    "license": "MIT",
+    "description": "Seal and verify authority-preserving execution itineraries",
+    "changes": "CLI moved into shared module; original binary delegates to it. Domain library unchanged except module export. Release profile centralized; deprecated test binary lookup modernized."
+  },
+  {
+    "name": "proposal-sieve",
+    "repository": "https://github.com/nicholas-ruest/proposal-sieve",
+    "revision": "04114b526ebe511c2145c39fd48a0bea2ffcd5e1",
+    "license": "MIT",
+    "description": "Fail-closed whole-proposal endpoint auditing for agent and sandbox plans",
+    "changes": "CLI moved into shared module; original binary delegates to it. Domain library unchanged except module export. Release profile centralized; deprecated test binary lookup modernized."
+  },
+  {
+    "name": "inlet-guard",
+    "repository": "https://github.com/nicholas-ruest/inlet-guard",
+    "revision": "aa5c0230d25c7dd181d9404f8eb826a8b29243db",
+    "license": "MIT",
+    "description": "Fail-closed inbound boundary checks for local agent gateways",
+    "changes": "CLI moved into shared module; original binary delegates to it. Domain library unchanged except module export. Release profile centralized; deprecated test binary lookup modernized."
+  },
+  {
+    "name": "grantline",
+    "repository": "https://github.com/nicholas-ruest/grantline",
+    "revision": "3ed153270f072c275a92d7d7497dc05a7104d540",
+    "license": "MIT",
+    "description": "Verify attenuated delegation mandates and authorize bounded agent actions",
+    "changes": "CLI moved into shared module; original binary delegates to it. Domain library unchanged except module export. Release profile centralized; deprecated test binary lookup modernized."
+  },
+  {
+    "name": "capability-ladder",
+    "repository": "https://github.com/nicholas-ruest/capability-ladder",
+    "revision": "4ec9bc4f1e550b17e490825a77fbe1bcaf8ef98a",
+    "license": "MIT",
+    "description": "Audit delegated capability chains for privilege amplification and context drift",
+    "changes": "CLI moved into shared module; original binary delegates to it. Domain library unchanged except module export. Release profile centralized; deprecated test binary lookup modernized."
+  },
+  {
+    "name": "grant-sieve",
+    "repository": "https://github.com/nicholas-ruest/grant-sieve",
+    "revision": "cb3de3e3888d0909aafb44190204d70b4a152af7",
+    "license": "MIT",
+    "description": "Detect effective permission growth between portable access-grant snapshots",
+    "changes": "CLI moved into shared module; original binary delegates to it. Domain library unchanged except module export. Release profile centralized; deprecated test binary lookup modernized."
+  },
+  {
+    "name": "patch-cage",
+    "repository": "https://github.com/nicholas-ruest/patch-cage",
+    "revision": "3b09e1ea272eac6b0cc372b389c4ab8a8e000521",
+    "license": "MIT OR Apache-2.0",
+    "description": "Fail-closed policy checks for Git patches before remediation",
+    "changes": "CLI moved into shared module; original binary delegates to it. Domain library unchanged except module export. Release profile centralized; deprecated test binary lookup modernized."
+  }
+]

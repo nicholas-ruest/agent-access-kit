@@ -1,0 +1,22 @@
+[package]
+name = "grant-sieve"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.88"
+description = "Detect effective permission growth between portable access-grant snapshots"
+license = "MIT"
+repository = "https://github.com/nicholas-ruest/grant-sieve"
+readme = "README.md"
+keywords = ["authorization", "iam", "security", "cli", "audit"]
+categories = ["command-line-utilities", "development-tools"]
+
+[dependencies]
+clap = { version = "4.5.53", features = ["derive"] }
+serde = { version = "1.0.228", features = ["derive"] }
+serde_json = "1.0.145"
+thiserror = "2.0.17"
+time = { version = "0.3.44", features = ["formatting", "parsing", "serde"] }
+
+[dev-dependencies]
+tempfile = "3.23.0"
+
