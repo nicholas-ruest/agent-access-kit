@@ -1,0 +1,37 @@
+{
+  "kit": "agent-access-kit",
+  "components": [
+    {
+      "name": "referent-gate",
+      "version": "0.1.0"
+    },
+    {
+      "name": "tierlock",
+      "version": "0.1.0"
+    },
+    {
+      "name": "proposal-sieve",
+      "version": "0.1.0"
+    },
+    {
+      "name": "inlet-guard",
+      "version": "0.1.0"
+    },
+    {
+      "name": "grantline",
+      "version": "0.1.0"
+    },
+    {
+      "name": "capability-ladder",
+      "version": "0.1.0"
+    },
+    {
+      "name": "grant-sieve",
+      "version": "0.1.0"
+    },
+    {
+      "name": "patch-cage",
+      "version": "0.1.0"
+    }
+  ]
+}

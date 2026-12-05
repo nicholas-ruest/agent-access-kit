@@ -7,20 +7,25 @@ description = "Agent Access Kit: 8 tools in one Rust executable"
 license = "MIT"
 repository = "https://github.com/nicholas-ruest/agent-access-kit"
 
+readme = "README.md"
+keywords = ["cli", "toolkit", "rust"]
+categories = ["command-line-utilities"]
+exclude = ["npm/**", "dist/**", "target/**", ".github/**"]
+
 [workspace]
 resolver = "3"
 members = ["crates/*"]
 
 [dependencies]
 clap = "4.5"
-referent-gate = { path = "crates/referent-gate" }
-tierlock = { path = "crates/tierlock" }
-proposal-sieve = { path = "crates/proposal-sieve" }
-inlet-guard = { path = "crates/inlet-guard" }
-grantline = { path = "crates/grantline" }
-capability-ladder = { path = "crates/capability-ladder" }
-grant-sieve = { path = "crates/grant-sieve" }
-patch-cage = { path = "crates/patch-cage" }
+referent-gate = { path = "crates/referent-gate", version = "=0.1.0" }
+tierlock = { path = "crates/tierlock", version = "=0.1.0" }
+proposal-sieve = { path = "crates/proposal-sieve", version = "=0.1.0" }
+inlet-guard = { path = "crates/inlet-guard", version = "=0.1.0" }
+grantline = { path = "crates/grantline", version = "=0.1.0" }
+capability-ladder = { path = "crates/capability-ladder", version = "=0.1.0" }
+grant-sieve = { path = "crates/grant-sieve", version = "=0.1.0" }
+patch-cage = { path = "crates/patch-cage", version = "=0.1.0" }
 
 [dev-dependencies]
 assert_cmd = "2"
